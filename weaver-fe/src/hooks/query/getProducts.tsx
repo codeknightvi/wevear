@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 
-export const getProduct = function () {
+export const useGetPorducts = function () {
   const { data, isLoading, isError, error } = useQuery({
     queryKey: ["products"],
     queryFn: async () => {

@@ -16,9 +16,6 @@ const router = createBrowserRouter([
     children: [
       { path: "/", element: <ProductPage />, index: true },
       { path: routes.product.path, element: <ProductPage /> },
-      { path: routes.product.path, element: <ProductPage /> },
-      // { path: routes.work.path, element: <WorkPage /> },
-      // { path: routes.projects.path, element: <ProjectPage /> },
     ],
   },
   { path: "*", element: <>invalid page</> },

@@ -1,8 +1,8 @@
-import { getProduct } from "query/getProducts";
+import { useGetPorducts } from "@hooks/query/getProducts";
 import { useEffect } from "react";
 
 export default function ProductPage() {
-  const { data } = getProduct();
+  const { data } = useGetPorducts();
   useEffect(() => {
     console.log("data", data);
   }, []);

@@ -10,6 +10,7 @@ import {
   // NavigationMenuTrigger,
   // NavigationMenuViewport,
 } from "./ui/navigation-menu";
+import { routes } from "@config/routes";
 
 export function Nav() {
   return (
@@ -17,7 +18,7 @@ export function Nav() {
       <NavigationMenuList>
         <NavigationMenuItem>
           <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-            <Link to="/products">Docs</Link>
+            <Link to={routes.product.path}>Docs</Link>
           </NavigationMenuLink>
         </NavigationMenuItem>
       </NavigationMenuList>
