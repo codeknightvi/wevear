@@ -1,7 +1,9 @@
 import Express from "express";
-import getProducts from "../controllers/get_product";
+import getProducts from "@/server/controllers/get_product";
+import createProduct from "@/server/controllers/create_product";
+
 const router = Express.Router();
 
-router.route("/").get(getProducts);
+router.route("/").get(getProducts).post(createProduct);
 
-module.exports = router;
+export default router;
