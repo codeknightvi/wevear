@@ -5,7 +5,7 @@ function Layout() {
   return (
     <div className="h-full">
       <Nav />
-      <div className="p-10 pt-[100px] min-h-[calc(100vh)] bg-primary">
+      <div className="p-10 pt-[100px] min-h-[calc(100vh)]">
         <Outlet />
       </div>
     </div>

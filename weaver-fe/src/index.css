@@ -12,7 +12,7 @@
 
 :root {
   /* padding: 10px; */
-  background-color: white;
+  background-color: black;
   overflow-x: hidden;
   line-height: 1.5;
   color-scheme: light dark;
@@ -33,16 +33,16 @@ html,
 body {
   background-color: white;
   scroll-behavior: smooth;
-  scroll-padding-top: 100px;
+  /* scroll-padding-top: 100px; */
   box-sizing: border-box;
   width: 100%;
   /* nav 100px */
-  height: calc(100vh - 100px);
+  height: calc(100vh);
 }
 
 nav {
   background-color: #ffffff;
-  height: 100px;
+  /* height: 100px; */
 }
 
 @theme {
