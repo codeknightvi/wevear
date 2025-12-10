@@ -15,10 +15,15 @@ import { routes } from "@config/routes";
 export function Nav() {
   return (
     <NavigationMenu>
-      <NavigationMenuList>
+      <NavigationMenuList className="w-screen">
         <NavigationMenuItem>
           <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-            <Link to={routes.product.path}>Docs</Link>
+            <Link to={routes.home.path}>Home</Link>
+          </NavigationMenuLink>
+        </NavigationMenuItem>
+        <NavigationMenuItem>
+          <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
+            <Link to={routes.product.path}>Product</Link>
           </NavigationMenuLink>
         </NavigationMenuItem>
       </NavigationMenuList>
